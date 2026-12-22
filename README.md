@@ -55,7 +55,7 @@ Scan your own network with one of the tools above, capture the traffic, and see 
 
 The nmap index is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When one of the tools changes what it asks nmap for, its line is corrected here first, and the example of a scan in the network chapter is corrected with it. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The line for each tool is corrected whenever the tool changes what it asks nmap for, so the network chapter finds here a scan that runs as written. It adds:
 
 - The options of nmap by purpose, from an inventory of a network to telling industrial devices apart (chapter 8, Network and Cloud Security, Residency and Sovereignty)
 - An exercise from both sides: scan your own network, then look for the scan in its traffic (chapter 19, Security Operations, Threat Intelligence and Incident Response)
@@ -74,7 +74,7 @@ Its information is used to update his textbook, [Cybersecurity in the Gulf](http
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-إذا غيرت أداة منها ما تطلبه من nmap يصحح سطرها هنا أولا، ثم يصحح عليه مثال الفحص في فصل الشبكات.
+يصحح سطر كل أداة كلما غيرت ما تطلبه من nmap، فيجد فصل الشبكات هنا مثالا على الفحص يعمل كما كتب.
 
 - خيارات nmap مرتبة بحسب الغرض، من جرد الشبكة إلى التعرف على أجهزة المصانع (الفصل 7، أمن الشبكات)
 - تمرين من طرفين، يفحص القارئ شبكته ثم يبحث عن أثر الفحص في حركتها (الفصل 14، مراقبة الأمن والعمليات الأمنية)
