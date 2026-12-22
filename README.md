@@ -20,7 +20,7 @@ An index of the tools in this account that run nmap: what each one asks it for, 
 | [ThreatMapper Pro](https://github.com/SiteQ8/ThreatMapper) | `-sS -T4 -F`: the common ports of a whole network, to put its hosts in order of risk | `sudo .venv/bin/python threatmapper_pro.py -t 192.168.1.0/24 --format html` |
 | [OWASP Top 10 Scanner](https://github.com/SiteQ8/owasp-top10-scanner) | `-sS -sV -O`: the ports and versions of one web server, before it tests the pages | `sudo .venv/bin/python owasp_scanner.py -t 192.168.1.10` |
 | [KWT5h13ld](https://github.com/SiteQ8/KWT5h13ld) | `-sV -sC --top-ports 1000`: the services on the network your machine is in | `sudo ./kwt5h13ld.sh net-scan` |
-| [OTAUD](https://github.com/SiteQ8/OTAUD) | `--script modbus-discover`, and the scripts for S7, DNP3, EtherNet/IP and BACnet: which industrial device answers | `sudo ./otaud.sh -t 192.168.1.0/24 -s full` |
+| [OTAUD](https://github.com/SiteQ8/OTAUD) | `--script modbus-discover`, and the scripts for S7, DNP3, EtherNet/IP and BACnet: which industrial device answers | `sudo ./otaud.sh -t 192.168.1.20 -s full` |
 | [KaliMCP](https://github.com/SiteQ8/KaliMCP) | Eight sets of options, from a quick look to every port, for a program that speaks MCP | `python3 scripts/kalimcp_server.py --port 7070` |
 
 Industrial controllers can stop when they are scanned. Try OTAUD on a test bench before you take it near a plant.
