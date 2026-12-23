@@ -25,6 +25,18 @@ An index of the tools in this account that run nmap: what each one asks it for, 
 
 Industrial controllers can stop when they are scanned. Try OTAUD on a test bench before you take it near a plant.
 
+## What changed since the last scan
+
+Keep one scan as the baseline, scan again another day, and let `ndiff` print the difference. It belongs to nmap, and on Debian and Ubuntu it is a package of its own.
+
+```bash
+nmap -sn -oX baseline.xml 192.168.1.0/24
+nmap -sn -oX today.xml 192.168.1.0/24
+ndiff baseline.xml today.xml
+```
+
+A line that starts with `+` is new and one that starts with `-` is gone. `ndiff` ends with 1 when the two scans differ, so a scheduled job can send a message only on that day.
+
 ## The other side
 
 [NetHawk](https://github.com/SiteQ8/NetHawk) finds a scan in a packet capture. It reports a host that tries 15 ports or more on another one, or the same port on 15 hosts or more, when seven in ten of its attempts get nowhere:
@@ -47,6 +59,8 @@ Scan your own network with one of the tools above, capture the traffic, and see 
 | `--top-ports 1000` | The number of common ports to try |
 | `-T4` | A faster pace, on a scale from 0 to 5 |
 | `--script` | The scripts named after it |
+| `-sn` | Which hosts answer, without looking at their ports |
+| `-oX` | The result as an XML file |
 
 <!-- about -->
 ## The author and the book
